@@ -1333,7 +1333,7 @@ __metadata:
     etag: "npm:^1.8.1"
     express-session: "npm:^1.18.1"
     finalhandler: "npm:^2.1.0"
-    fresh: "npm:^2.0.0"
+    fresh: "npm:^3.0.0"
     hbs: "npm:4.2.1"
     http-errors: "npm:^2.0.0"
     marked: "npm:^15.0.3"
@@ -1581,6 +1581,13 @@ __metadata:
   version: 2.0.0
   resolution: "fresh@npm:2.0.0"
   checksum: 10c0/0557548194cb9a809a435bf92bcfbc20c89e8b5eb38861b73ced36750437251e39a111fc3a18b98531be9dd91fe1411e4969f229dc579ec0251ce6c5d4900bbc
+  languageName: node
+  linkType: hard
+
+"fresh@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "fresh@npm:3.0.0"
+  checksum: 10c0/3001127af9edb6286cdae33d192c8d0c8f5aaa3a0aba4901b2c15c2220fbc6ca9894832215fda46c747a2da096131209448d210175fc4cf338fda889c0880826
   languageName: node
   linkType: hard
 
